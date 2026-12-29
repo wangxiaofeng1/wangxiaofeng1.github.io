@@ -14,10 +14,13 @@ author_profile: true
 
 ### Undergraduate Students
 - Toby Williams
+- Kevin Harrington
+- Joshua Snowden
+- Alperen Altin
 
 ## Alumni
 ### PhD Students
-- Samuel Dauchert
+- Samuel Dauchert (now engineer at Savannah River National Lab)
 - Yingcong Zhang (now senior signal integrity engineer at Astera Labs; co-advised with Prof. Guoan Wang)
 - Xin Zhang (now assistant professor in the University of Southern Maine)
 - Rabab Abdelfattah (now assistant professor at the University of Southern Mississippi)
